@@ -184,3 +184,66 @@
 # numbers = [1, 2, 3, 4, 5]
 # print(2 in numbers)
 # print(8 in numbers)         # 보통 if(8 in numbers) 이렇게 사용을 함
+
+
+# ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++ #
+
+
+# 이중 리스트(이차원 리스트)
+# 하나의 리스트 내부에 또다른 리스트가 있는 경우
+# 내부 리스트의 값을 참조할 때는 []를 2개 사용한다
+
+# list1 = [1, 'cit', True]
+# list2 = [3, 2, 'py']
+# list3 = [list1, list2]
+# print(list1)
+# print(list2)
+# print(list3)
+# print(list3[0][1])
+# print(list3[1][1])
+# print(list3[0])
+
+
+# ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++ #
+
+# 삼중 리스트(3차원 리스트)
+# 하나의 리스트 내부에 또 다른 리스트 내부에 또 다른 리스트가 있는 것
+# 값을 참조할 때 []를 3개 사용한다.
+
+
+
+# ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++ #
+
+
+# cafe = ['starlucks', 'mollys', 'emiya', 'forafams']
+# main = ['americano', 'cappuccino', 'cafelatte', 'americano']
+# price = [3700, 4600, 3200, 4100]
+# location = ['a street', 'b street', 'c street', 'd street']
+# cafetable = [cafe, main, price, location]
+# print(cafetable)
+# print()
+
+# 이중 리스트의 내용을 한줄씩 보기
+# for i in cafetable:
+#     print(i)
+# print()
+
+# # 가격의 정보만 출력
+# print(cafetable[2])
+# print()
+
+# mollys의 정보만 출력
+# for i in range(len(cafetable)):
+#     print(cafetable[i][1], end= ' ')
+# print()
+
+
+# ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++ #
+
+
+# 리스트 합치기
+# + 기호를 이용하여 리스트를 합칠 수 있음(단, 중첩리스트일 경우 똑같은 중첩이여야 함)
+a = [1, 2, 3]
+b = [2, 3, 4]
+c = a + b
+print(c)
